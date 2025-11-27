@@ -1,0 +1,9 @@
+google_sheet:
+  sheet_id: "1nT8HUPMwcyceoOAzkRYB45SoGo1sxek1j8pUiHGJ9DE"
+  worksheet_name: "Sheet1"
+
+filter_by_product: "ALL"
+
+google_credentials_path: "data/credentials.json"
+
+bot_url: "https://app.limechat.ai/widget?website_token=ZfjaTspnTnFm4AVW1DAU1d83#/"
